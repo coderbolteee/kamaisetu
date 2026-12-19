@@ -1,0 +1,10 @@
+{
+  "name": "KamaiSetu — Har Kamai Ka Asli Hisaab",
+  "short_name": "KamaiSetu",
+  "description": "Financial co-pilot for Indian gig delivery partners.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#14213D",
+  "theme_color": "#14213D",
+  "icons": []
+}

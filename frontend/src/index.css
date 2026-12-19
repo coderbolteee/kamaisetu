@@ -1,0 +1,49 @@
+@import "@fontsource-variable/manrope";
+@import "./styles/liquid-glass.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Manrope Variable", Manrope, "Mukta", sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Manrope Variable", Manrope, "Anek Devanagari", sans-serif;
+  }
+}
+
+.lane-divider {
+  border-top: 2px dashed rgba(20, 33, 61, 0.18);
+}
+
+.dark .lane-divider {
+  border-top-color: rgba(255, 255, 255, 0.18);
+}
+
+.receipt-perforation {
+  background-image: radial-gradient(circle at 8px 0, transparent 5px, currentColor 5.5px);
+  background-size: 16px 8px;
+  background-repeat: repeat-x;
+}
+
+html.text-size-large {
+  font-size: 18px;
+}
+
+html.text-size-xlarge {
+  font-size: 20px;
+}
+
+html.high-contrast body {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+html.high-contrast .dark body {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
